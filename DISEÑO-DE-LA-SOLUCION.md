@@ -12,4 +12,17 @@
 
 <img width="467" height="341" alt="{2E14D451-B082-4643-9BC7-344361B3C803}" src="https://github.com/user-attachments/assets/c64085b0-555a-48cc-baf6-5098feaf817d" />
 
+**IMPACTO AMBIENTAL:** El impacto ambiental de este proyecto se genera principalmente por la fabricación y el desecho de los componentes electrónicos utilizados, como la placa ESP32, los sensores ultrasónicos/ToF, los motores hápticos y las baterías recargables de litio 18650. La extracción de materias primas para estos elementos requiere un consumo alto de agua y energía, generando una huella ecológica inicial. Además, durante el armado, pruebas y uso diario del bastón y del chaleco, existe un riesgo constante de que los cables, sensores o conectores sufran daños por caídas, tirones o desgaste físico. Si estas piezas defectuosas o las baterías degradadas terminan en la basura común, se transforman en residuos electrónicos (RAEE) que liberan metales pesados y compuestos químicos nocivos en el suelo y el agua.
+
+<img width="406" height="234" alt="image" src="https://github.com/user-attachments/assets/24ee06cc-fb9b-415d-a55e-48a3953a238b" />
+
+
+
+
+**ACCIONES DE MITIGACION:**Para mitigar este impacto de forma práctica, el proyecto adopta un montaje modular mediante soportes ajustables, abrazaderas y conectores rápidos en lugar de sellados con pegamento permanente, lo que facilita reparar, retirar y reutilizar componentes como los sensores y el ESP32 en el chaleco o en posteriores iteraciones. Asimismo, el uso de porta-baterías independientes permite reemplazar únicamente las celdas 18650 que hayan perdido su capacidad de carga, evitando desechar la placa o la estructura completa del bastón. En cuanto a la estructura base, se busca emplear materiales livianos, duraderos y biodegradables o reciclables (como listones de madera tratada o plásticos reutilizados). Finalmente, todos los componentes inservibles y las baterías agotadas se acopiarán de manera separada para ser entregados en contenedores o puntos de reciclaje de residuos electrónicos (RAEE) autorizados.
+
+<img width="286" height="243" alt="image" src="https://github.com/user-attachments/assets/a344c185-a8c2-486d-989b-9af71e480a65" />
+
+
+
 
