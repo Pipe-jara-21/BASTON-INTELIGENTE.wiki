@@ -1,1 +1,11 @@
-.
+**DIAGRAMA DE CAJA NEGRA:** Define la estructura general del sistema sin detallar el código interno. Muestra cómo las Entradas (señales de los sensores de distancia superior e inferior, y los datos de ruta y orientación) ingresan al Procesador Central ESP32, el cual funciona alimentado desde el bloque de Energía por baterías de litio 18650 de 3.7V. Tras procesar estas señales y ejecutar los algoritmos de navegación, el microcontrolador genera las Salidas correspondientes hacia el usuario: alertas sonoras mediante un buzzer para obstáculos terrestres, alertas hápticas en el mango del bastón para obstáculos aéreos y guía de navegación táctil en el torso mediante los motores del chaleco.
+
+<img width="597" height="221" alt="{8FF0FF99-9A31-44CE-9A49-82C833B12872}" src="https://github.com/user-attachments/assets/7f60d431-bfd9-413d-a413-87bafa4f3b62" />
+
+
+
+**DIAGRAMA DE FLUJO:** Detalla la lógica de decisión en tiempo real durante la marcha del usuario. Inicia al encender el sistema e indicar el avance con el motor frontal, entrando a un bucle de monitoreo que evalúa continuamente la presencia de obstáculos: si el camino está libre, el usuario avanza según la ruta hasta confirmar si llegó a su destino o regresar al incio; si se detecta un obstáculo, el sistema determina si es aéreo (activando la vibración del mango) o terrestre (activando el buzzer). Finalmente, evalúa las vías de escape activando el motor izquierdo o derecho del chaleco para guiar el giro, o el motor trasero en caso de bloqueo total para indicar la detención y reorientación de la ruta, retornando siempre al ciclo de monitoreo continuo.
+
+<img width="467" height="341" alt="{2E14D451-B082-4643-9BC7-344361B3C803}" src="https://github.com/user-attachments/assets/c64085b0-555a-48cc-baf6-5098feaf817d" />
+
+
