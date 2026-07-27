@@ -1,6 +1,6 @@
 **DIAGRAMA DE CAJA NEGRA:** Define la estructura general del sistema sin detallar el código interno. Muestra cómo las Entradas (señales de los sensores de distancia superior e inferior, y los datos de ruta y orientación) ingresan al Procesador Central ESP32, el cual funciona alimentado desde el bloque de Energía por baterías de litio 18650 de 3.7V. Tras procesar estas señales y ejecutar los algoritmos de navegación, el microcontrolador genera las Salidas correspondientes hacia el usuario: alertas sonoras mediante un buzzer para obstáculos terrestres, alertas hápticas en el mango del bastón para obstáculos aéreos y guía de navegación táctil en el torso mediante los motores del chaleco.
 
-<img width="597" height="221" alt="{8FF0FF99-9A31-44CE-9A49-82C833B12872}" src="https://github.com/user-attachments/assets/7f60d431-bfd9-413d-a413-87bafa4f3b62" />
+<img width="590" height="212" alt="{55B6D8D5-C8B2-4129-8C26-CC7F9C666E4F}" src="https://github.com/user-attachments/assets/bae8a24f-b951-4bcc-842f-8c1919a70953" />
 
 
 
