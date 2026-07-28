@@ -143,7 +143,7 @@ para el cumplimiento del objetivo.
 
 
 ### 2.2 diagrama de flujo chaleco 
-<img width="707" height="781" alt="Flujo_chaleco drawio" src="https://github.com/user-attachments/assets/ff7c80d9-126e-4480-8706-a146f069df1a" />
+<img width="707" height="782" alt="Flujo_chaleco drawio (1)" src="https://github.com/user-attachments/assets/0bdbed08-1bda-48f9-aa88-3a4f88fb96f9" />
 
 
 # Otros códigos y plataformas usadas
