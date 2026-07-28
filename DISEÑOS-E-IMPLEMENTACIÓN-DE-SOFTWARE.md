@@ -1,4 +1,4 @@
-#Pruebas unitarias de sensores y actuadores
+# Pruebas unitarias de sensores y actuadores
 
 Antes de juntar todo, se debe probar cada componente por separado. Una prueba que mueve o lee *un* componente, para confirmar que quedó bien
 conectado y que responde antes de mezclarlo con lo demás. Si algo falla, así sabemos
