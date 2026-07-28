@@ -152,18 +152,18 @@ para el cumplimiento del objetivo.
 
 Utilizamos diversas herramientas que ayudaron a realizar el proyecto.
 
-### Arduino IDE (C++)
+### 3.1 Arduino IDE (C++)
 
 Todo el software se programó en el Arduino IDE, usando lenguaje C++. Aunque se sugiere MicroPython, se optó por el Arduino IDE porque ya se encontraba instalado y el grupo ya venía trabajando en esa plataforma.
 
-### Soporte y librerías
+### 3.2 Soporte y librerías
 
 Para poder compilar sobre la ESP32, en el Arduino IDE se instaló el paquete de placas *esp32*. Sobre este se usaron dos librerías que ya vienen incluidas con él: `WiFi.h`, que se encarga de crear la red WiFi, y `WebServer.h`, que atiende las peticiones que llegan desde los botones de la página necesaria para el chaleco.
 
-### Página web embebida (HTML + CSS + JavaScript)
+### 3.3 Página web embebida (HTML + CSS + JavaScript)
 
 La interfaz de control es una página web que la misma ESP32 genera y sirve, y que va dentro del propio código del proyecto. Está hecha con tres tecnologías web: el HTML arma la estructura (el título y los botones), el CSS le da la apariencia (colores, tamaños, bordes) y el JavaScript envía la orden a la ESP32 al tocar un botón, sin recargar la página.
 
-### draw.io
+### 3.4 draw.io
 
 Los diagramas de flujo del proyecto se hicieron en draw.io, una plataforma web gratuita que permite hacerlos de manera gráfica y simplificada. Estos diagramas se exportan en formato PNG, se importan a github y se muestran en wiki 
