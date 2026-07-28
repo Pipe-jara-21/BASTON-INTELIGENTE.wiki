@@ -134,7 +134,7 @@ void loop() {
   delay(600);
 }
 ```
-##Diagramas de flujo solución
+#Diagramas de flujo solución
 los diagramas de flujo permiten visualizar el proceso de forma general para lograr entender el paso a paso
 para el cumplimiento del objetivo
 ### 2.1 diagrama de flujo bastón
