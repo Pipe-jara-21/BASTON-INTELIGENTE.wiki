@@ -173,12 +173,12 @@ Los diagramas de flujo del proyecto se hicieron en draw.io, una plataforma web g
 
 El chaleco se maneja desde el navegador del celular. La ESP32 crea una red WiFi propia y sirve una página web con tres botones. Al tocar un botón, el navegador le manda una orden a la ESP32, que enciende el motor correspondiente y lo apaga sola después de un momento. En el prototipo esto reemplaza la idea original de guiar al usuario con Google Maps. En vez de que una app de navegación que guie al invidente, lo hace una persona desde la interfaz.
 
-### Cómo se comunican el celular y la ESP32
+### 4.1 Cómo se comunican el celular y la ESP32
 
 La ESP32 trabaja como un pequeño servidor web. Cuando el usuario se conecta a la red `Chaleco_Guia` y abre la dirección `192.168.4.1`, la ESP32 le entrega la página con los botones. A partir de ahí, cada botón tiene asignada una "ruta" que se muestra en el diagrama de flujo `/avanzar`, `/izquierda` y `/derecha`. Al tocar un botón, el navegador pide esa ruta y la ESP32 responde encendiendo el motor del lado correspondiente.
 
 
-### Cómo responde la ESP32
+### 4.2 Cómo responde la ESP32
 
 Del lado de la ESP32, el programa deja registrada una ruta para cada botón. Cuando llega la petición, ejecuta la función que le corresponde, que enciende el motor y guarda el momento en que lo hizo:
 
@@ -205,6 +205,6 @@ if (derOn && millis() - tDer >= DURACION) {
 }
 ```
 
-### Cómo se debe usar
+### 4.3 Cómo se debe usar
 
 Al encender el chaleco, en el celular se busca la red WiFi `Chaleco_Guia` (clave `12345678`), se conecta y se abre el navegador en la dirección `192.168.4.1`. Aparecen los tres botones (AVANZAR, IZQUIERDA, DERECHA) y, al tocar uno, vibra el motor de ese lado durante un momento y se apaga solo después del tiempo estipulado.
