@@ -6,7 +6,7 @@ cuál pieza es. Todo va sobre la **ESP32** en el **Arduino IDE (C++)**.
 
 ---
 
-## 1. Sensor ultrasónico HC-SR04
+## 1.1 Sensor ultrasónico HC-SR04
 
 El HC-SR04 mide distancias con sonido. El código le manda un pulso corto por el pin
 TRIG; el sensor suelta un chillido inaudible y espera a que el eco rebote en el
@@ -53,7 +53,7 @@ mostrando la distancia y cambiar cuando uno acerca o aleja la mano del sensor.
 
 ---
 
-## 2. Buzzer (aviso de obstáculo bajo)
+## 1.2 Buzzer (aviso de obstáculo bajo)
 
 El buzzer es el que avisa cuando el sensor de abajo ve un obstáculo cerca del piso.
 Esta prueba solo lo hace sonar de forma intermitente para confirmar que suena. Es para
@@ -80,7 +80,7 @@ pitido (0.2 s sonando, 0.8 s callado).
 
 ---
 
-## 3. Motor de vibración (uno solo)
+## 1.3 Motor de vibración (uno solo)
 
 Esta prueba mueve un motor de vibración. Sirve igual para el motor del mango del bastón
 y para cada motor del chaleco. Sin embargo, el pin de la ESP32 no alimenta el motor
@@ -106,7 +106,7 @@ void loop() {
 
 ---
 
-## 4. Los dos motores del chaleco
+## 1.4 Los dos motores del chaleco
 
 Esta prueba revisa que los dos motores del chaleco funcionen por separado: primero
 vibra el izquierdo y luego el derecho, uno a la vez. Así podemos asegurarnos de que cada motor
@@ -132,19 +132,16 @@ void loop() {
   delay(600);
   digitalWrite(MOTOR_DER, LOW);
   delay(600);
+}
+```
+## 2 Diagramas de flujo solución
+los diagramas de flujo permiten visualizar el proceso de forma general para lograr entender el paso a paso
+para el cumplimiento del objetivo
+### 2.1 diagrama de flujo bastón
+![alt](url)
+<img width="473" height="452" alt="Diagramas_flujo-Flujo del baston drawio" src="https://github.com/user-attachments/assets/3c8c2e1e-2ad1-416c-b6f5-d90b87eb9b3d" />
 
----
 
-# 5. Diagramas de flujo
-
-Los siguientes diagramas muestran, a nivel de la solución, las tareas que realiza cada parte del proyecto.
-
-## 5.1 Flujo del bastón
-
-Aquí arrastras la imagen flujo_baston.png
-
-## 5.2 Flujo del chaleco
-
-Aquí arrastras la imagen flujo_chaleco.png
+### 2.2 diagrama de flujo chaleco 
 
 
