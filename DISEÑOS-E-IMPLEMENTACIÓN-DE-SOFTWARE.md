@@ -139,14 +139,11 @@ void loop() {
 los diagramas de flujo permiten visualizar el proceso de forma general para lograr entender el paso a paso
 para el cumplimiento del objetivo.
 ### 2.1 diagrama de flujo bastón
-![alt](url)
 <img width="473" height="452" alt="Diagramas_flujo-Flujo del baston drawio" src="https://github.com/user-attachments/assets/3c8c2e1e-2ad1-416c-b6f5-d90b87eb9b3d" />
 
 
 ### 2.2 diagrama de flujo chaleco 
-![alt](url)
 <img width="707" height="781" alt="Flujo_chaleco drawio" src="https://github.com/user-attachments/assets/ff7c80d9-126e-4480-8706-a146f069df1a" />
-
 
 
 # Otros códigos y plataformas usadas
