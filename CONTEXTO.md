@@ -1,11 +1,12 @@
-**PROBLEMATICA:** Las personas con discapacidad visual enfrentan serias limitaciones de movilidad e independencia al utilizar el bastón tradicional, ya que, aunque es una herramienta fundamental, presenta deficiencias críticas al detectar únicamente obstáculos a nivel del suelo mediante el contacto físico inmediato. Esto deja completamente desprotegida la parte superior del cuerpo ante objetos suspendidos o elevados, lo que aumenta el riesgo constante de sufrir accidentes; asimismo, esta limitación obliga al usuario a depender de un rastreo manual continuo por contacto, lo que genera incertidumbre sobre la ruta a seguir, reduce la fluidez del desplazamiento y afecta negativamente su autonomía en el entorno urbano.
+# Análisis general
+## **PROBLEMATICA:** Las personas con discapacidad visual enfrentan serias limitaciones de movilidad e independencia al utilizar el bastón tradicional, ya que, aunque es una herramienta fundamental, presenta deficiencias críticas al detectar únicamente obstáculos a nivel del suelo mediante el contacto físico inmediato. Esto deja completamente desprotegida la parte superior del cuerpo ante objetos suspendidos o elevados, lo que aumenta el riesgo constante de sufrir accidentes; asimismo, esta limitación obliga al usuario a depender de un rastreo manual continuo por contacto, lo que genera incertidumbre sobre la ruta a seguir, reduce la fluidez del desplazamiento y afecta negativamente su autonomía en el entorno urbano.
 
 <img width="400" height="400" alt="{1F18A592-843C-4C3B-81E1-F51457852DEF}" src="https://github.com/user-attachments/assets/33c95016-3265-4475-98b4-a4c280e94e1c" />
 
-**OBJETIVO PRINCIPAL:**
+## **OBJETIVO PRINCIPAL:**
 Ofrecer a la persona con discapacidad visual una experiencia de desplazamiento segura, fluida e intuitiva, reduciendo el miedo a sufrir accidentes con la parte superior del cuerpo y devolviéndole la confianza para explorar su entorno de forma independiente.
 
-**OBJETIVOS ESPECIFICOS:**
+## **OBJETIVOS ESPECIFICOS:**
 
 * Garantizar la protección integral del cuerpo: Proteger de forma anticipada la cabeza, el rostro y el torso ante objetos suspendidos (ramas, letreros, toldos) que el bastón tradicional no logra detectar.
 
@@ -36,8 +37,9 @@ Ofrecer a la persona con discapacidad visual una experiencia de desplazamiento s
 * No está diseñado para usarse bajo lluvias y condiciones extremas.
 
 **ROADMAP**
+# Fases y proceso
 
-🟦**Fase 1(Diseño):** 
+## 🟦**Fase 1(Diseño):** 
 
 * Componentes: Elegimos el ESP32, los sensores, buzzers y motores vibradores.
 
@@ -45,7 +47,7 @@ Ofrecer a la persona con discapacidad visual una experiencia de desplazamiento s
 
 * Chaleco: Planificamos dónde colocar los motores en el torso para que la vibración sea cómoda y clara.
 
-🟩**Fase 2(Hardware):**
+## 🟩**Fase 2(Hardware):**
 
 * PCB del Chaleco: Fabricamos la placa de circuito para controlar los motores desde el ESP32.
 
@@ -53,7 +55,7 @@ Ofrecer a la persona con discapacidad visual una experiencia de desplazamiento s
 
 * Chaleco: Ubicamos el sistema electrónico dentro (PCB con sus respectivos componentes) 
 
-🟨**Fase 3(Programación):**
+## 🟨**Fase 3(Programación):**
 
 * Lectura de Sensores: Programamos el ESP32 para medir distancias mediante los sensores y responder correctamente frente a los obstáculos.
 
@@ -61,7 +63,7 @@ Ofrecer a la persona con discapacidad visual una experiencia de desplazamiento s
 
 * Navegación: Configuramos la respuesta de los motores vibradores frente al emulador encargado de controlar la dirección y ruta a seguir 
 
-🟥**Fase 4(Pruebas y Ajustes):**
+## 🟥**Fase 4(Pruebas y Ajustes):**
 
 * Pruebas Rápidas: Probamos la respuesta ante entornos con diferentes dificultades, incluyendo obstaculos aereos
 
