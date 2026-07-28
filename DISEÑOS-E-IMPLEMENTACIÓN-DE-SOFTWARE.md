@@ -1,4 +1,4 @@
-# Pruebas unitarias de sensores y actuadores
+#Pruebas unitarias de sensores y actuadores
 
 Antes de juntar todo, se debe probar cada componente por separado. Una prueba que mueve o lee *un* componente, para confirmar que quedó bien
 conectado y que responde antes de mezclarlo con lo demás. Si algo falla, así sabemos
@@ -134,7 +134,7 @@ void loop() {
   delay(600);
 }
 ```
-## 2 Diagramas de flujo solución
+##Diagramas de flujo solución
 los diagramas de flujo permiten visualizar el proceso de forma general para lograr entender el paso a paso
 para el cumplimiento del objetivo
 ### 2.1 diagrama de flujo bastón
