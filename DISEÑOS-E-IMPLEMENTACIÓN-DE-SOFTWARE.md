@@ -137,7 +137,7 @@ void loop() {
 # Diagramas de flujo solución
 
 los diagramas de flujo permiten visualizar el proceso de forma general para lograr entender el paso a paso
-para el cumplimiento del objetivo
+para el cumplimiento del objetivo.
 ### 2.1 diagrama de flujo bastón
 ![alt](url)
 <img width="473" height="452" alt="Diagramas_flujo-Flujo del baston drawio" src="https://github.com/user-attachments/assets/3c8c2e1e-2ad1-416c-b6f5-d90b87eb9b3d" />
