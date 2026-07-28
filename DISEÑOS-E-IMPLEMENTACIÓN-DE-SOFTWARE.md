@@ -156,7 +156,7 @@ Utilizamos diversas herramientas que ayudaron a realizar el proyecto.
 
 Todo el software se programó en el Arduino IDE, usando lenguaje C++. Aunque se sugiere MicroPython, se optó por el Arduino IDE porque ya se encontraba instalado y el grupo ya venía trabajando en esa plataforma.
 
-### Soporte de placas y librerías
+### Soporte y librerías
 
 Para poder compilar sobre la ESP32, en el Arduino IDE se instaló el paquete de placas *esp32*. Sobre este se usaron dos librerías que ya vienen incluidas con él: `WiFi.h`, que se encarga de crear la red WiFi, y `WebServer.h`, que atiende las peticiones que llegan desde los botones de la página necesaria para el chaleco.
 
