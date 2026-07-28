@@ -133,3 +133,16 @@ void loop() {
   digitalWrite(MOTOR_DER, LOW);
   delay(600);
 
+
+## 5. Diagramas de flujo
+
+Los siguientes diagramas muestran, a nivel de la solución, las tareas que realiza cada parte del proyecto.
+
+### 5.1 Flujo del bastón
+
+
+
+### 5.2 Flujo del chaleco
+
+
+
