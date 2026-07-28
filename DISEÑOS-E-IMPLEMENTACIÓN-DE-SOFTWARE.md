@@ -169,7 +169,7 @@ La interfaz de control es una página web que la misma ESP32 genera y sirve, y q
 
 Los diagramas de flujo del proyecto se hicieron en draw.io, una plataforma web gratuita que permite hacerlos de manera gráfica y simplificada. Estos diagramas se exportan en formato PNG, se importan a github y se muestran en wiki 
 
-## Interacción con la interfaz de control
+# Interacción con la interfaz de control
 
 El chaleco se maneja desde el navegador del celular. La ESP32 crea una red WiFi propia y sirve una página web con tres botones. Al tocar un botón, el navegador le manda una orden a la ESP32, que enciende el motor correspondiente y lo apaga sola después de un momento. En el prototipo esto reemplaza la idea original de guiar al usuario con Google Maps. En vez de que una app de navegación que guie al invidente, lo hace una persona desde la interfaz.
 
