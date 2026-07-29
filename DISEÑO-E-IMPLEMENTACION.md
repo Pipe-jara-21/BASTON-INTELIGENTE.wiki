@@ -8,7 +8,7 @@ Para el cuerpo del bastón se optó por un palo, priorizando la funcionalidad: a
 
 Los componentes se fijaron alrededor del palo, pero pensando siempre en que se trata de un prototipo. Por eso el montaje se hizo de manera que las piezas se puedan desconectar y retirar con facilidad, sin tener que romper nada, ya que durante el desarrollo era normal tener que reacomodar sensores, revisar conexiones o cambiar partes. Cada elemento quedó ubicado según su función: el sensor inferior orientado hacia el piso, el sensor superior hacia el frente en la parte del mango, el buzzer en el cuerpo del bastón y el motor de vibración en el mango.
 
-### La caja de la electrónica
+### La protección de la electrónica
 
 La electrónica del proyecto (la ESP32, la alimentación y el cableado) no se protegió lo que la hace vulnerable a factores ambientales y le quita facultades en la calle, dejar los componentes expuestos es arriesgado, pero permite reconocer fácilmente los componentes y facilita la explicación del proceso de diseño electrónico.
 
@@ -23,7 +23,4 @@ El segundo criterio es la comodidad: el chaleco es liviano, para que sea fácil 
 ### El bastón
 El bastón se realizó pegado a un palo de madera de un metro como medida estándar de bastones cercana. con un grosor y peso mayor al promedio por su construcción maciza. esto se reconoce como un punto en contra, porque hace más difícil el transporte de este en todo momento
 
-### Criterio general: un prototipo modificable
-
-En todo el diseño externo primó la idea de prototipo. Antes que un producto sellado y definitivo, se buscó una estructura que se pudiera desconectar, ajustar y reparar con facilidad, porque a lo largo del desarrollo fue necesario cambiar y volver a montar piezas en varias ocasiones. Esa flexibilidad permitió seguir avanzando a pesar de los inconvenientes que se presentaron durante la construcción.
 
