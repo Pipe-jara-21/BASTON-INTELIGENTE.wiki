@@ -10,7 +10,7 @@ Los componentes se fijaron alrededor del palo, pero pensando siempre en que se t
 
 ### La caja de la electrónica
 
-La electrónica del proyecto (la ESP32, la alimentación y el cableado) se protegió dentro de una caja, para resguardarla de golpes y del contacto directo durante el uso. En un dispositivo pensado para andar en la calle, dejar los componentes expuestos es arriesgado, así que la caja cumple un papel de protección.
+La electrónica del proyecto (la ESP32, la alimentación y el cableado) no se protegió lo que la hace vulnerable a factores ambientales y le quita facultades en la calle, dejar los componentes expuestos es arriesgado, pero permite reconocer fácilmente los componentes y facilita la explicación del proceso de diseño electrónico.
 
 Al igual que con el resto del montaje, la estructura se pensó como un prototipo. en lugar de sellarla por completo, se dejó de forma que se pueda abrir y acceder a la electrónica cuando sea necesario, ya sea para reconectar algo, corregir una falla, mejorarlo o volver a programar la ESP32. Esa accesibilidad fue clave, teniendo en cuenta que durante el proceso hubo que intervenir el circuito en repetidas ocasiones.
 
