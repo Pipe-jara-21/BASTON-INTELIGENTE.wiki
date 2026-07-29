@@ -6,7 +6,11 @@ Define la estructura general del sistema sin detallar el código interno. Muestr
 
 ## **DIAGRAMA TECNOLOGICO:** 
 
-El diagrama ilustra la arquitectura de hardware que conecta el entorno con el usuario mediante el bastón y el chaleco. Los sensores ultrasónicos y ToF capturan las señales físicas del entorno (distancia a obstáculos) y las convierten en señales eléctricas para el microcontrolador ESP32 de doble núcleo. Este procesa los datos en tiempo real junto con el emulador de navegación de 3 direcciones para determinar la ruta. Finalmente, el ESP32 envía señales eléctricas a los motores hápticos y zumbadores piezoeléctricos, transformándolas en estímulos físicos (vibraciones y sonidos) para guiar al usuario, mientras un módulo central de energía alimenta a todos los componentes del sistema.
+Aquí tienes la versión sintetizada:
+
+---
+
+El diagrama ilustra la arquitectura de hardware del sistema. Los sensores ultrasónicos detectan la distancia a obstáculos y envían señales eléctricas al ESP32, que procesa los datos en tiempo real junto con el emulador para determinar la ruta. Para enviar la respuesta al usuario, el ESP32 activa los **motores vibradores**a través de **transistores NPN (2N2222)**, respaldados por **resistencias de 1 kΩ**, estos componentes, junto con la **protoboard** y los **cables de extensión**, no son los principales, pero resultan esenciales para el funcionamiento y protección del circuito. Finalmente, todo el sistema es alimentado por una **batería 18650 de Litio y una powerbank de energia solar .
 
 <img width="512" height="414" alt="image" src="https://github.com/user-attachments/assets/550adb9c-d3b5-4749-a25e-a0c5cb5f1552" />
 
