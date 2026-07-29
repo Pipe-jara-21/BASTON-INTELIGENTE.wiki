@@ -6,7 +6,10 @@ Más allá de la electrónica, el proyecto necesitaba una estructura física que
 
 Para el cuerpo del bastón se optó por un palo, priorizando la funcionalidad: antes que nada, el dispositivo tenía que seguir sirviendo como un bastón de verdad, es decir, mantener el apoyo y el uso normal al que la persona ya está acostumbrada. Sobre esa base se montó la electrónica.
 
-Los componentes se fijaron alrededor del palo, pero pensando siempre en que se trata de un prototipo. Por eso el montaje se hizo de manera que las piezas se puedan desconectar y retirar con facilidad, sin tener que romper nada, ya que durante el desarrollo era normal tener que reacomodar sensores, revisar conexiones o cambiar partes. Cada elemento quedó ubicado según su función: el sensor inferior orientado hacia el piso, el sensor superior hacia el frente en la parte del mango, el buzzer en el cuerpo del bastón y el motor de vibración en el mango.
+se ubicaron los sensores en la parte superior e inferior buscando cubrir puntos claves: altos y bajos.
+
+El bastón se realizó pegado a un palo de madera de un metro como medida estándar de bastones cercana. con un grosor y peso mayor al promedio por su construcción maciza. esto se reconoce como un punto en contra, porque hace más difícil el transporte de este en todo momento
+
 
 ### La protección de la electrónica
 
@@ -19,8 +22,4 @@ Al igual que con el resto del montaje, la estructura se pensó como un prototipo
 El chaleco se diseñó con dos criterios principales, pensados en la persona que lo va a usar. El primero es la seguridad: se eligió un chaleco reflectivo, de modo que la persona con discapacidad visual sea visible para los demás, especialmente de noche, cuando el riesgo de no ser vista por vehículos u otros transeúntes aumenta.
 
 El segundo criterio es la comodidad: el chaleco es liviano, para que sea fácil de portar y no represente una carga al llevarlo puesto durante el desplazamiento. Sobre él van montados los tres motores de vibración (el central, el izquierdo y el derecho) junto con la ESP32 que los controla.
-
-### El bastón
-El bastón se realizó pegado a un palo de madera de un metro como medida estándar de bastones cercana. con un grosor y peso mayor al promedio por su construcción maciza. esto se reconoce como un punto en contra, porque hace más difícil el transporte de este en todo momento
-
 
